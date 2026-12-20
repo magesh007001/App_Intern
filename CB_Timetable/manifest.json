@@ -1,0 +1,24 @@
+{
+  "name": "Class Buddy Timetable",
+  "short_name": "Class Buddy",
+  "description": "A fictional timetable app that shows Monday's classes and still opens with the network off.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#23408e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
